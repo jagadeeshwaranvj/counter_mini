@@ -1,0 +1,37 @@
+ @import url('https://fonts.cdnfonts.com/css/font');
+
+                
+*{
+    padding:0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    color: white;
+    font-family: 'Product Sans', sans-serif; 
+    height: 100vh;                                          
+}
+.counter_container {
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    margin: 250px auto;
+    width: 850px;
+    background-color: rgb(125, 187, 220);
+    border-radius: 25px;
+    padding: 20px 20px;
+    box-shadow: 0px 0px 100px greenyellow;
+}
+.btn{
+    color: white;
+     font-size: 100px;
+     background: none;
+     border: none;
+     font-weight: bold;
+}
+.ctr_data{
+   font-size: 100px;
+   font-weight: bold;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+    .bo{
+      display: flex;
+      justify-content: center;
+      margin: 350px auto;
+      
+    }
+    .counter_container{
+        border:  2px solid red;
+    }
+</style>
+</head>
+<body>
+   <div class="bo">
+    <button class="btn" onclick="decrease()"> -</button>
+    <div class="counter_container" id="counter_container">add to card</div>
+    <button class="btn" onclick="increase()">+</button>
+   </div>
+</body>
+<script>
+
+let count=0;
+    function decrease(){
+        count--;
+if(count>=1){
+    document.getElementById("counter_container").innerHTML=count;
+}
+    }
+
+    function increase(){
+        count++;
+        document.getElementById("counter_container").innerHTML=count;
+    }
+</script>
+</html>
